@@ -648,7 +648,7 @@
             var nm = document.getElementById("nm"), sum = document.getElementById("sum"), wa = document.getElementById("wa");
             function msg() { return "Hello Deepak, I would like to confirm my visit to Sarvam, A Sanctuary of Wellness.\n\nName: " + nm.value.trim() + "\nDate: Wednesday , 9 December 2026\nTime: 10:00 AM onwards\nVenue: 37D Gallery, Signature Global" }
             function upd() {
-                if (nm.value.trim()) { sum.textContent = "Wednesday 9 December, 5:00 PM onwards"; wa.href = "https://wa.me/918076962611?text=" + encodeURIComponent(msg()); wa.setAttribute("aria-disabled", "false") }
+                if (nm.value.trim()) { sum.textContent = "Wednesday 9 December,10:00 AM - 7:00 PM "; wa.href = "https://wa.me/918076962611?text=" + encodeURIComponent(msg()); wa.setAttribute("aria-disabled", "false") }
                 else { sum.textContent = ""; wa.href = "#"; wa.setAttribute("aria-disabled", "true") }
             }
             nm.addEventListener("input", upd);
